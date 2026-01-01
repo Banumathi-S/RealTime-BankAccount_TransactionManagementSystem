@@ -1,0 +1,5 @@
+repository\BankAccountRepository.class
+controller\BankAccountController.class
+model\BankAccount.class
+service\BankAccountService.class
+Springjpa\Real_TimeBankAccount_TransactionManagemtSystem\App.class
